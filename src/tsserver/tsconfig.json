@@ -6,8 +6,5 @@
             "node"
         ]
     },
-    "references": [
-        { "path": "../typescript" }
-    ],
     "include": ["**/*"]
 }

@@ -7,14 +7,5 @@
             "chai"
         ]
     },
-    "references": [
-        { "path": "../compiler" },
-        { "path": "../services" },
-        { "path": "../jsTyping" },
-        { "path": "../server" },
-        { "path": "../typingsInstallerCore" },
-        { "path": "../deprecatedCompat" },
-        { "path": "../harness" }
-    ],
     "include": ["**/*"]
 }
