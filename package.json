@@ -82,8 +82,8 @@
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.56.1",
         "which": "^3.0.1",
-        "limina": "https://pkg.pr.new/senaoxi/limina@0c28927",
-        "limina-migrate": "https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927"
+        "limina": "https://pkg.pr.new/senaoxi/limina@7e85df3",
+        "limina-migrate": "https://pkg.pr.new/senaoxi/limina/limina-migrate@7e85df3"
     },
     "overrides": {
         "typescript@*": "$typescript"
