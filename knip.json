@@ -11,11 +11,8 @@
         "src/typescript/typescript.ts",
         "src/typingsInstaller/nodeTypingsInstaller.ts",
         "src/watchGuard/watchGuard.ts",
-
         "src/testRunner/tests.ts",
         "src/testRunner/_namespaces/Harness.ts",
-
-        // The rest of the entry files, mostly to track used dependencies:
         ".gulp.js",
         "scripts/eslint/{rules,tests}/*.cjs",
         "scripts/*.{cjs,mjs}"

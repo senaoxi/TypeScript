@@ -31,6 +31,9 @@ export default defineConfig(({ mode } = {}) => {
         ],
       },
     },
+    source: {
+      knip: true,
+    },
     proof: {
       allowlist: [
         {
